@@ -1,3 +1,4 @@
+English | [Português (Brasil)](README.pt-br.md)
 
 # F. S. Teixeira
 
