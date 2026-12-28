@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**fs-teixeira/fs-teixeira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# F. S. Teixeira
 
-Here are some ideas to get you started:
+**Instrumentation, Automation and Robotics Engineering**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Engineering & Academic Portfolio
+
+---
+
+## About
+
+Undergraduate engineering student interested in applied science,
+engineering and technological development.
+
+This portfolio is dedicated to documenting engineering projects,
+computational studies, technical investigations and academic development.
+
+## Areas of Interest
+
+- Instrumentation and Measurement Systems
+- Automation and Control Systems
+- Robotics
+- Mechanical Design and CAD
+- Applied Mathematics
+- Scientific Computing
+
+## Engineering Projects
+
+Projects will be progressively developed, documented and published.
+
+## Academic Studies
+
+Technical studies, theoretical investigations and computational
+applications will be documented in dedicated repositories.
+
+---
+
+*Engineering, science and continuous learning.*
